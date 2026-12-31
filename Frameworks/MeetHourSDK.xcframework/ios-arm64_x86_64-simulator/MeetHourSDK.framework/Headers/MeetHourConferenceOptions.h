@@ -92,6 +92,41 @@
 - (void)setFeatureFlag:(NSString *_Nonnull)flag withValue:(id _Nonnull)value;
 
 /**
+ * Interface config overrides, passed to the meeting like the
+ * #interfaceConfig.KEY=value part of a meeting link. The app takes
+ * DISABLE_TOURS (YES: no guided tours or "Take a tour" buttons),
+ * DISABLE_THEME_MODE (YES: no light / dark switcher, always light),
+ * DEFAULT_THEME_MODE (@"light", @"dark" or @"system": the mode until the user
+ * picks one), DISABLE_HOST_CONTROLS (YES: no Host Controls), DISABLE_NOTES
+ * (YES: no meeting Notes) and DISABLE_LANGUAGE (YES: no language picker; the
+ * language stays as it is). The meeting token's interfaceconfigoverwrite comes
+ * after them.
+ */
+@property (nonatomic, readonly, nonnull) NSDictionary *interfaceConfigOverrides;
+
+- (void)setInterfaceConfigOverride:(NSString *_Nonnull)key withBoolean:(BOOL)value;
+- (void)setInterfaceConfigOverride:(NSString *_Nonnull)key withValue:(id _Nonnull)value;
+
+/**
+ * Config overrides, passed to the meeting like the #config.KEY=value part of a
+ * meeting link, so they go through the same whitelist
+ * (react/features/base/config/configWhitelist.js). Values are booleans,
+ * numbers, strings, arrays or dictionaries. The typed options of this builder
+ * (audioMuted, prejoinPageEnabled, subject, ...) are applied after them.
+ */
+@property (nonatomic, readonly, nonnull) NSDictionary *configOverrides;
+
+- (void)setConfigOverride:(NSString *_Nonnull)key withBoolean:(BOOL)value;
+- (void)setConfigOverride:(NSString *_Nonnull)key withValue:(id _Nonnull)value;
+
+/**
+ * The toolbar buttons, in order: config.toolbarButtons (for example
+ * @[@"microphone", @"camera", @"chat", @"hangup"]). Same as
+ * setConfigOverride:@"toolbarButtons" withValue:buttons.
+ */
+- (void)setToolbarButtons:(NSArray<NSString *> *_Nonnull)buttons;
+
+/**
  * CallKit call handle, to be used when implementing incoming calls.
  */
 @property (nonatomic, copy, nullable) NSString *callHandle;

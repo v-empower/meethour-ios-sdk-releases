@@ -12,14 +12,6 @@
 		<data>
 		M5zdV8/VsUEWm2Ff8xQoeC0dpjk=
 		</data>
-		<key>GoogleMobileAdsResources.bundle/Info.plist</key>
-		<data>
-		lOheRCkA/oEEU8RoxW2U9uZXCPI=
-		</data>
-		<key>GoogleMobileAdsResources.bundle/PrivacyInfo.xcprivacy</key>
-		<data>
-		VWCA3MeaiPMoOAS1uOteTSLX8js=
-		</data>
 		<key>Headers/InfoPlistUtil.h</key>
 		<data>
 		TYJfuyLgPT/vhlp29zFyIjioaLY=
@@ -34,7 +26,7 @@
 		</data>
 		<key>Headers/MeetHourConferenceOptions.h</key>
 		<data>
-		fYhWKBYcQmdFicxKuIL8nAy/Upk=
+		NsdfqoX52PC6rjRdvCb930H5urY=
 		</data>
 		<key>Headers/MeetHourLogger.h</key>
 		<data>
@@ -42,7 +34,7 @@
 		</data>
 		<key>Headers/MeetHourSDK-Swift.h</key>
 		<data>
-		LKLvOSC8xK5vmzsnFoOwFRX2svE=
+		h4JBtmqmzSfq+hdcpBXQkZiJgEc=
 		</data>
 		<key>Headers/MeetHourSDK.h</key>
 		<data>
@@ -62,11 +54,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		J8/rYNTogZdxlKdX4i/wWqzEB+o=
+		9/ZkdkFAs4k8WDTfZKV2zAbpb4g=
 		</data>
 		<key>MSAL.bundle/Info.plist</key>
 		<data>
-		j4GmE55qPKLuYfVQCgSPrTnfDNE=
+		t0HV/yV8vM+tWpAJfJt8kyWM0GU=
 		</data>
 		<key>MSAL.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -102,43 +94,43 @@
 		</data>
 		<key>Modules/MeetHourSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		nbyjkB76L7siCAMO/9JZzXjIFCE=
+		p9bVITJSVDvHo4fvpsBfiAYo5E8=
 		</data>
 		<key>Modules/MeetHourSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		2cRtbOzdwxB/+u8cl6hXr9Vq1gY=
+		mHrC1HXH/Xfyx+2WbejFRWyw4is=
 		</data>
 		<key>Modules/MeetHourSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		8vJw9Kfpv+xmUlpIAS2R94w6GHM=
+		oicQxjnPAnyI9WvuqhinISBnOnY=
 		</data>
 		<key>Modules/MeetHourSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		2cRtbOzdwxB/+u8cl6hXr9Vq1gY=
+		mHrC1HXH/Xfyx+2WbejFRWyw4is=
 		</data>
 		<key>Modules/MeetHourSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		c4nNQDw0EzGYxRYISk3SmHMoxL4=
+		bDcgaiyZSVFIwRZTizQ/Xu8EJUQ=
 		</data>
 		<key>Modules/MeetHourSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		nbyjkB76L7siCAMO/9JZzXjIFCE=
+		p9bVITJSVDvHo4fvpsBfiAYo5E8=
 		</data>
 		<key>Modules/MeetHourSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		DTYfek7jtiWEoTJAXu93ErElrUQ=
+		59nuRUISBHbJiBg/im5Sdv0Xnvw=
 		</data>
 		<key>Modules/MeetHourSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		sj4+D93BqPGmrvi+qEG8B0rngug=
+		nDLpEp78z3HpcUhy5k/7Z9S0cxI=
 		</data>
 		<key>Modules/MeetHourSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		DTYfek7jtiWEoTJAXu93ErElrUQ=
+		59nuRUISBHbJiBg/im5Sdv0Xnvw=
 		</data>
 		<key>Modules/MeetHourSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		hPR8Qq51JHGL5B6TVeA/q4pjxA0=
+		ltOt2NZyP1/B5GcfIDL3b8IxbnE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -146,7 +138,7 @@
 		</data>
 		<key>React-Core_privacy.bundle/Info.plist</key>
 		<data>
-		+t00uQdIc3jptSj2+yZJ+Htq70s=
+		wcoLqqOCluraPkF26ITlHDkX1aE=
 		</data>
 		<key>React-Core_privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -154,19 +146,11 @@
 		</data>
 		<key>React-cxxreact_privacy.bundle/Info.plist</key>
 		<data>
-		XjZh0p0ERgiIxxraotQPIh5pitw=
+		UHZ892VtG6NKS77xNje3kfQphLQ=
 		</data>
 		<key>React-cxxreact_privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
 		dxJQFdQ77efnBkB0VBZmuIamJ4g=
-		</data>
-		<key>UserMessagingPlatformResources.bundle/Info.plist</key>
-		<data>
-		72oo/x1SPzH/uCt6KyfB9Qxbp8I=
-		</data>
-		<key>UserMessagingPlatformResources.bundle/PrivacyInfo.xcprivacy</key>
-		<data>
-		k9OFlDPBRWfteJ+bfG12WAoBuls=
 		</data>
 		<key>assets/images/GIPHY_icon.png</key>
 		<data>
@@ -203,6 +187,10 @@
 		<key>assets/images/loading2.gif</key>
 		<data>
 		Qo9fl2x7aJotIriN3Sww10B8XYA=
+		</data>
+		<key>assets/images/logo-deep-linking.png</key>
+		<data>
+		S1e8LnPT3M6sWAdIS2c5T3W7kno=
 		</data>
 		<key>assets/images/onedrivelogo.png</key>
 		<data>
@@ -330,7 +318,7 @@
 		</data>
 		<key>main.jsbundle</key>
 		<data>
-		Wj7ChqLghsbArsPgAHhhV1mnhCQ=
+		+dO0JM+sdHQdTCCy+kn/9FkDfS0=
 		</data>
 		<key>meet-hour-waiting.mp3</key>
 		<data>
@@ -401,20 +389,6 @@
 			AqtX5OZ6DLSN0v80gw6KxA9EdvsIymvj9c2Eb2RoQPA=
 			</data>
 		</dict>
-		<key>GoogleMobileAdsResources.bundle/Info.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			8ZiOPtGU1kKZxvANPv84ax6aZo91ZOTGWpE410iwgM8=
-			</data>
-		</dict>
-		<key>GoogleMobileAdsResources.bundle/PrivacyInfo.xcprivacy</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			afsRJYL8I/wGxjXJYdJio/e0tWVNKEeHSR3jAA2t+dI=
-			</data>
-		</dict>
 		<key>Headers/InfoPlistUtil.h</key>
 		<dict>
 			<key>hash2</key>
@@ -440,7 +414,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ijvN6Wc1I5GfdwTZu+m2soF2hfHGbz0NtpV50qABguY=
+			vRXUEceBjdGYODCQLpfmU9zP4w9ekfZrckZCSJmZo7s=
 			</data>
 		</dict>
 		<key>Headers/MeetHourLogger.h</key>
@@ -454,7 +428,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			TcX/vJ1g9DYVi2D9q/wsFg/4+/H6+5HTHR1zUH8Hz18=
+			6+iahjL+A/LAO++xwxxp6TeAseNfo/tR141Bps8wqVo=
 			</data>
 		</dict>
 		<key>Headers/MeetHourSDK.h</key>
@@ -489,7 +463,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8svgk8HdF7a6JcPptgR4dlF8qSaJi+Ti8sJjydowGXk=
+			X1x4jXayfu1QiBL+xPOlLEbG82hcYJJ/D8vQrx9CrTg=
 			</data>
 		</dict>
 		<key>MSAL.bundle/PrivacyInfo.xcprivacy</key>
@@ -552,70 +526,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tGpN0sjcNCi6bdeZ6yVstWbjPbnZhWB9gx36LEbjLVs=
+			yMBTynrtGNTgADTQn7tEJAQRvGlW70Pgo/uBp0+BR9I=
 			</data>
 		</dict>
 		<key>Modules/MeetHourSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wLRpUQ9++waEFAuzg0v4dfAnYqsIAis2IHXW1bRqHn0=
+			hnpJ3IJfNh+/AUaMZ6+ExyigdszSkkCHfc6NPaXCll8=
 			</data>
 		</dict>
 		<key>Modules/MeetHourSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			eGs2Mmo3YuFqZb6ibzFBABVmX2yEOpQfB4376RV4djM=
+			xI3/cG/6WaYs9oDQP2RCNPBxkXUpm2oT2QJwOCk6+RY=
 			</data>
 		</dict>
 		<key>Modules/MeetHourSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wLRpUQ9++waEFAuzg0v4dfAnYqsIAis2IHXW1bRqHn0=
+			hnpJ3IJfNh+/AUaMZ6+ExyigdszSkkCHfc6NPaXCll8=
 			</data>
 		</dict>
 		<key>Modules/MeetHourSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WgQI2ZiuUl2viwm7RDIoXIGUEvBc15qy01ISKKX3/is=
+			7Tm/swj5FKzxy79Y5R2+XMD6M5jxKDfgbEsVEAQUNfU=
 			</data>
 		</dict>
 		<key>Modules/MeetHourSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tGpN0sjcNCi6bdeZ6yVstWbjPbnZhWB9gx36LEbjLVs=
+			yMBTynrtGNTgADTQn7tEJAQRvGlW70Pgo/uBp0+BR9I=
 			</data>
 		</dict>
 		<key>Modules/MeetHourSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dw+hEMBVO6XFdn/zduWGEVQs9VVrBZpFlGT5DIsbAGk=
+			pBD/xk7ZEQOOiImGt0rgdD+b48AUeyat8Mker8oQbas=
 			</data>
 		</dict>
 		<key>Modules/MeetHourSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cJEab5rIz9GEOToHM38c8I2We070XzD5ZV81gEE8jK4=
+			6pouzXIqIOkGs5TB7+LVOytFcfGBbK92Jq9GW/AIrVE=
 			</data>
 		</dict>
 		<key>Modules/MeetHourSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dw+hEMBVO6XFdn/zduWGEVQs9VVrBZpFlGT5DIsbAGk=
+			pBD/xk7ZEQOOiImGt0rgdD+b48AUeyat8Mker8oQbas=
 			</data>
 		</dict>
 		<key>Modules/MeetHourSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			b186/M3cuIcD4K2wSRne6dgFVwoHCTCNg+HemIHsZsU=
+			Tz+qleVm97rtnT2g/yB3J5z74SPttC968wgmgnBTIEI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -629,7 +603,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hb1s1a+HPGFP9W0nI8Po4bIonJWONYfD1cl6/V68teA=
+			HG36zGazKEunTZFQ6BxVwWeeW6iu2NBJWOFTP63k9NY=
 			</data>
 		</dict>
 		<key>React-Core_privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -643,7 +617,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qkuTdRbxVp4WiSinGEJ57vj7b1mWHnsJ0YolzcrsIOg=
+			idWVPkhXGhd3th48o+AkjOhGGlMZiLmQF5Mm/K7HTrk=
 			</data>
 		</dict>
 		<key>React-cxxreact_privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -651,20 +625,6 @@
 			<key>hash2</key>
 			<data>
 			BYfRVcVqb08GR+vGtqC9AmYVzWEO6PIJqXhrealq0zU=
-			</data>
-		</dict>
-		<key>UserMessagingPlatformResources.bundle/Info.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			vGPp73SjMfripQkqHYZlqbPhgo6qfge3v3S7W5+5zR8=
-			</data>
-		</dict>
-		<key>UserMessagingPlatformResources.bundle/PrivacyInfo.xcprivacy</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			RbetuZ/NLZYqHIAPv8wTJbV6f6QWX0FhgjI7tf/pyQA=
 			</data>
 		</dict>
 		<key>assets/images/GIPHY_icon.png</key>
@@ -728,6 +688,13 @@
 			<key>hash2</key>
 			<data>
 			oJIkwpQcftKY7n82qZlu4Nqe1JXF1cPtZ3b2coLv8WE=
+			</data>
+		</dict>
+		<key>assets/images/logo-deep-linking.png</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			w7T3JEYfuq5Qa4RrxuD3lZJQWa06BJFlcIN4KcuXR+M=
 			</data>
 		</dict>
 		<key>assets/images/onedrivelogo.png</key>
@@ -951,7 +918,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9ckHx3rLcEagGIcjfECkJvKx7Zhv3+UTdkGNxAzuOfk=
+			iG2dodBLLsQxjMcqn3iJSUUZJW/tW7NJoPvSZMakzig=
 			</data>
 		</dict>
 		<key>meet-hour-waiting.mp3</key>

@@ -18,7 +18,7 @@ import PackageDescription
 
 // Keep in sync with MeetHourSDK.podspec. Also the Git tag that carries the
 // Release assets referenced below.
-let sdkVersion = "5.0.31"
+let sdkVersion = "5.0.32"
 
 let downloadBase =
     "https://github.com/v-empower/meethour-ios-sdk-releases/releases/download/\(sdkVersion)"
@@ -26,12 +26,12 @@ let downloadBase =
 // Replaced by scripts/make-spm-release.sh. Checksums are only verified when SPM
 // downloads an artifact, so placeholders still parse and dump cleanly.
 let checksums: [String: String] = [
-    "MeetHourSDK": "bf2063306758973f19a622da256fcd369866fccd6b85ff8cbfae160ef13ecf6b",
-    "MeetHourSDKModules": "9ddbfb91be4812d47a53842c4b84aa44aaa270f859f3ab4b592b00f89fa61cdc",
-    "WebRTC": "2467f521838f185b4039b12a0a467ea6a3976cdb967304020f0bb1ad8cdb23e9",
-    "hermesvm": "4b1bb4a2b8b5893d612a271b46e44cc0a85d842abbd6ba0823afc54588926b3c",
-    "React": "acf155858d9da327dfc2ede2d854c5b919cf0f833269be2d6980fd25332eea50",
-    "ReactNativeDependencies": "f11caf54ffb6d90860644502d9b7f07c577418aa29e78713f56acca256fd98dd",
+    "MeetHourSDK": "abcda129f1f2930b33981e2e36e0ae101cc3a5d463ca062884f48c62f8c68715",
+    "MeetHourSDKModules": "2a29590df2bca457edad810eb56c744678ba037f2bf2f353f48ccdf364521669",
+    "WebRTC": "5d57c0689d0fec10fbb54c135870a6ceb40db1c8df4a5d5eb0cd60732d5afe22",
+    "hermesvm": "8e3e4a689c329c9edbea9262dee5cea7f7ef274c4691773a169deb40545cb27f",
+    "React": "0fcf641de8c140b6dd23089585db83103cc1ae843e85b168652511d3895fd8a8",
+    "ReactNativeDependencies": "91ce5e03af13def9049b0519e95ae9c0243a57a6eb896a545f725b693e2f2c49",
 ]
 
 func remoteFramework(_ name: String) -> Target {
