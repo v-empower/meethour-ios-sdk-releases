@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'MeetHourSDK'
-  s.version          = '5.0.31'
+  s.version          = '5.0.32'
   s.summary          = 'Meet Hour iOS SDK'
   s.description      = 'Meet Hour is HD Quality video conference solution with End to End Encrypted and many other features such as lobby mode, Donor box & Click&Pledge Connect for fundraising, Video call recording, Youtube Live Stream etc. For more details visit www.meethour.io.'
   s.homepage         = 'https://github.com/v-empower/meethour-ios-sdk-releases'
@@ -28,7 +28,7 @@ Pod::Spec.new do |s|
   # extension target only (not the app):
   #
   #   target 'MyBroadcastExtension' do
-  #     pod 'MeetHourSDK/BroadcastExtension', 'VERSION'
+  #     pod 'MeetHourSDK/BroadcastExtension', '5.0.32'
   #   end
   #
   # No code is needed in the extension. In its Info.plist set

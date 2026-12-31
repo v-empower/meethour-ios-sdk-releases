@@ -12,9 +12,9 @@
 //  That module comes from MeetHourSDK.xcframework, not from this file.
 //
 
-public enum MeetHourSDK-ReactNativePackage {
+public enum MeetHourSDKReactNativePackage {
     /// Version of the binary artifacts this package resolves to.
-    public static let version = "5.0.31"
+    public static let version = "5.0.32"
 
     /// Whether the resolved product bundles the React Native runtime.
     /// True for `MeetHourSDK`, false for `MeetHourSDK-ReactNative`.

@@ -59,7 +59,7 @@ For an Objective-C, Swift or Flutter app:
 platform :ios, '15.1'
 
 target 'MeetHourSDKTest' do
-    pod 'MeetHourSDK', '~> 5.0.31'
+    pod 'MeetHourSDK', '~> 5.0.32'
 
     post_install do |installer|
         installer.pods_project.targets.each do |target|
@@ -76,7 +76,7 @@ For a React Native app, ask for the `ReactNative` subspec explicitly — plain
 above):
 
 ```ruby
-pod 'MeetHourSDK/ReactNative', '~> 5.0.31'
+pod 'MeetHourSDK/ReactNative', '~> 5.0.32'
 ```
 
 Most React Native apps get this transitively instead, by depending on
@@ -85,6 +85,11 @@ whose podspec already pins `MeetHourSDK/ReactNative`. That package also declares
 the modules the SDK expects the host to provide as `peerDependencies`, so
 `npm install` puts them in place; if any are missing, the components they back
 render as `<UnimplementedView>`.
+
+The `ReactNative` subspec runs on your app's React Native: 0.84 and 0.85
+(Expo SDK 56). Up to 5.0.31 it needed exactly 0.84.1; on 0.85 the app
+stopped at launch with `Symbol not found: __ZN8facebook5react12EventEmitter…`
+in `MeetHourSDK`.
 
 Replace `MeetHourSDKTest` with your project and target names.
 
@@ -99,6 +104,11 @@ in your project.
 Since the SDK requests camera and microphone access, make sure to include the
 required entries for `NSCameraUsageDescription` and `NSMicrophoneUsageDescription`
 in your `Info.plist` file.
+
+No Google Mobile Ads entries are needed. Up to 5.0.31 the SDK linked Google
+Mobile Ads and stopped the app at launch without a `GADApplicationIdentifier` in
+`Info.plist`; from 5.0.32 it doesn't, so remove `GADApplicationIdentifier` and
+`SKAdNetworkItems` unless your app shows AdMob ads itself.
 
 In order for app to properly work in the background, select the "audio" and "voip"
 background modes.

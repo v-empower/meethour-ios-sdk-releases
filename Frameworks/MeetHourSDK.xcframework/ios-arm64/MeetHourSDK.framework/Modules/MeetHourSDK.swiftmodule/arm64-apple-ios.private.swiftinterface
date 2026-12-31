@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.3.3 effective-5.10 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
-// swift-module-flags: -target arm64-apple-ios15.1 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name MeetHourSDK
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.3
+// swift-compiler-version: Apple Swift version 6.4.4 effective-5.10 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
+// swift-module-flags: -target arm64-apple-ios15.1 -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name MeetHourSDK
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.4
 import AVKit
 import CallKit
 import Foundation
@@ -11,7 +11,7 @@ import UIKit
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
-public typealias AnimationCompletion = (Swift.Bool) -> Swift.Void
+public typealias AnimationCompletion = (Swift::Bool) -> Swift::Void
 public protocol PiPViewCoordinatorDelegate : AnyObject {
   func enterPictureInPicture()
   func exitPictureInPicture()
@@ -19,7 +19,7 @@ public protocol PiPViewCoordinatorDelegate : AnyObject {
   init()
 }
 public class PiPViewCoordinator {
-  public var dragBoundInsets: UIKit.UIEdgeInsets {
+  public var dragBoundInsets: UIKit::UIEdgeInsets {
     get
     set
   }
@@ -28,77 +28,77 @@ public class PiPViewCoordinator {
     case upperRightCorner
     case lowerLeftCorner
     case upperLeftCorner
-    public static func == (a: MeetHourSDK.PiPViewCoordinator.Position, b: MeetHourSDK.PiPViewCoordinator.Position) -> Swift.Bool
-    public func hash(into hasher: inout Swift.Hasher)
-    public var hashValue: Swift.Int {
+    public static func == (a: MeetHourSDK::PiPViewCoordinator.MeetHourSDK::Position, b: MeetHourSDK::PiPViewCoordinator.MeetHourSDK::Position) -> Swift::Bool
+    public func hash(into hasher: inout Swift::Hasher)
+    public var hashValue: Swift::Int {
       get
     }
   }
-  public var initialPositionInSuperview: MeetHourSDK.PiPViewCoordinator.Position
+  public var initialPositionInSuperview: MeetHourSDK::PiPViewCoordinator.MeetHourSDK::Position
   @available(*, deprecated, message: "The PiP window size is now fixed to 150px.")
-  public var c: CoreFoundation.CGFloat
-  weak public var delegate: (any MeetHourSDK.PiPViewCoordinatorDelegate)?
-  @objc public init(withView view: UIKit.UIView)
-  @objc public func configureAsStickyView(withParentView parentView: UIKit.UIView? = nil)
-  @objc public func show(completion: MeetHourSDK.AnimationCompletion? = nil)
-  @objc public func hide(completion: MeetHourSDK.AnimationCompletion? = nil)
+  public var c: CoreFoundation::CGFloat
+  weak public var delegate: (any MeetHourSDK::PiPViewCoordinatorDelegate)?
+  @objc public init(withView view: UIKit::UIView)
+  @objc public func configureAsStickyView(withParentView parentView: UIKit::UIView? = nil)
+  @objc public func show(completion: MeetHourSDK::AnimationCompletion? = nil)
+  @objc public func hide(completion: MeetHourSDK::AnimationCompletion? = nil)
   @objc public func enterPictureInPicture()
   @objc public func exitPictureInPicture()
-  public func resetBounds(bounds: CoreFoundation.CGRect)
+  public func resetBounds(bounds: CoreFoundation::CGRect)
   public func stopDragGesture()
-  @objc open func configureExitPiPButton(target: Any, action: ObjectiveC.Selector) -> UIKit.UIButton
+  @objc open func configureExitPiPButton(target: Any, action: ObjectiveC::Selector) -> UIKit::UIButton
   @objc deinit
 }
 public protocol CXProviderProtocol : AnyObject {
-  var configuration: CallKit.CXProviderConfiguration { get set }
-  func setDelegate(_ delegate: (any CallKit.CXProviderDelegate)?, queue: Dispatch.DispatchQueue?)
-  func reportNewIncomingCall(with UUID: Foundation.UUID, update: CallKit.CXCallUpdate, completion: @escaping ((any Swift.Error)?) -> Swift.Void)
-  func reportCall(with UUID: Foundation.UUID, updated update: CallKit.CXCallUpdate)
-  func reportCall(with UUID: Foundation.UUID, endedAt dateEnded: Foundation.Date?, reason endedReason: CallKit.CXCallEndedReason)
-  func reportOutgoingCall(with UUID: Foundation.UUID, startedConnectingAt dateStartedConnecting: Foundation.Date?)
-  func reportOutgoingCall(with UUID: Foundation.UUID, connectedAt dateConnected: Foundation.Date?)
+  var configuration: CallKit::CXProviderConfiguration { get set }
+  func setDelegate(_ delegate: (any CallKit::CXProviderDelegate)?, queue: Dispatch::DispatchQueue?)
+  func reportNewIncomingCall(with UUID: Foundation::UUID, update: CallKit::CXCallUpdate, completion: @escaping ((any Swift::Error)?) -> Swift::Void)
+  func reportCall(with UUID: Foundation::UUID, updated update: CallKit::CXCallUpdate)
+  func reportCall(with UUID: Foundation::UUID, endedAt dateEnded: Foundation::Date?, reason endedReason: CallKit::CXCallEndedReason)
+  func reportOutgoingCall(with UUID: Foundation::UUID, startedConnectingAt dateStartedConnecting: Foundation::Date?)
+  func reportOutgoingCall(with UUID: Foundation::UUID, connectedAt dateConnected: Foundation::Date?)
   func invalidate()
 }
 public protocol CXCallControllerProtocol : AnyObject {
-  var calls: [CallKit.CXCall] { get }
-  func request(_ transaction: CallKit.CXTransaction, completion: @escaping ((any Swift.Error)?) -> Swift.Void)
+  var calls: [CallKit::CXCall] { get }
+  func request(_ transaction: CallKit::CXTransaction, completion: @escaping ((any Swift::Error)?) -> Swift::Void)
 }
-extension CallKit.CXProvider : MeetHourSDK.CXProviderProtocol {
+extension CallKit::CXProvider : MeetHourSDK::CXProviderProtocol {
 }
-extension CallKit.CXCallController : MeetHourSDK.CXCallControllerProtocol {
-  public var calls: [CallKit.CXCall] {
+extension CallKit::CXCallController : MeetHourSDK::CXCallControllerProtocol {
+  public var calls: [CallKit::CXCall] {
     get
   }
 }
-@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class MHCallKitProxy : ObjectiveC.NSObject {
-  public static var callKitProvider: (any MeetHourSDK.CXProviderProtocol)?
-  public static var callKitCallController: (any MeetHourSDK.CXCallControllerProtocol)?
-  @objc public static var enabled: Swift.Bool {
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class MHCallKitProxy : ObjectiveC::NSObject {
+  public static var callKitProvider: (any MeetHourSDK::CXProviderProtocol)?
+  public static var callKitCallController: (any MeetHourSDK::CXCallControllerProtocol)?
+  @objc public static var enabled: Swift::Bool {
     @objc get
     @objc set
   }
-  @objc public static func configureProvider(localizedName: Swift.String, ringtoneSound: Swift.String?, iconTemplateImageData: Foundation.Data?)
-  @objc public static func isProviderConfigured() -> Swift.Bool
-  @objc public static func addListener(_ listener: any MeetHourSDK.MHCallKitListener)
-  @objc public static func removeListener(_ listener: any MeetHourSDK.MHCallKitListener)
-  @objc public static func hasActiveCallForUUID(_ callUUID: Swift.String) -> Swift.Bool
-  @objc public static func reportNewIncomingCall(UUID: Foundation.UUID, handle: Swift.String?, displayName: Swift.String?, hasVideo: Swift.Bool, completion: @escaping ((any Swift.Error)?) -> Swift.Void)
-  @objc public static func reportCallUpdate(with UUID: Foundation.UUID, handle: Swift.String?, displayName: Swift.String?, hasVideo: Swift.Bool)
-  @objc public static func reportCall(with UUID: Foundation.UUID, endedAt dateEnded: Foundation.Date?, reason endedReason: CallKit.CXCallEndedReason)
-  @objc public static func reportOutgoingCall(with UUID: Foundation.UUID, startedConnectingAt dateStartedConnecting: Foundation.Date?)
-  @objc public static func reportOutgoingCall(with UUID: Foundation.UUID, connectedAt dateConnected: Foundation.Date?)
-  @objc public static func request(_ transaction: CallKit.CXTransaction, completion: @escaping ((any Swift.Error)?) -> Swift.Void)
+  @objc public static func configureProvider(localizedName: Swift::String, ringtoneSound: Swift::String?, iconTemplateImageData: Foundation::Data?)
+  @objc public static func isProviderConfigured() -> Swift::Bool
+  @objc public static func addListener(_ listener: any MeetHourSDK::MHCallKitListener)
+  @objc public static func removeListener(_ listener: any MeetHourSDK::MHCallKitListener)
+  @objc public static func hasActiveCallForUUID(_ callUUID: Swift::String) -> Swift::Bool
+  @objc public static func reportNewIncomingCall(UUID: Foundation::UUID, handle: Swift::String?, displayName: Swift::String?, hasVideo: Swift::Bool, completion: @escaping ((any Swift::Error)?) -> Swift::Void)
+  @objc public static func reportCallUpdate(with UUID: Foundation::UUID, handle: Swift::String?, displayName: Swift::String?, hasVideo: Swift::Bool)
+  @objc public static func reportCall(with UUID: Foundation::UUID, endedAt dateEnded: Foundation::Date?, reason endedReason: CallKit::CXCallEndedReason)
+  @objc public static func reportOutgoingCall(with UUID: Foundation::UUID, startedConnectingAt dateStartedConnecting: Foundation::Date?)
+  @objc public static func reportOutgoingCall(with UUID: Foundation::UUID, connectedAt dateConnected: Foundation::Date?)
+  @objc public static func request(_ transaction: CallKit::CXTransaction, completion: @escaping ((any Swift::Error)?) -> Swift::Void)
   @objc deinit
 }
-@objc public protocol MHCallKitListener : ObjectiveC.NSObjectProtocol {
+@objc public protocol MHCallKitListener : ObjectiveC::NSObjectProtocol {
   @objc optional func providerDidReset()
-  @objc optional func performAnswerCall(UUID: Foundation.UUID)
-  @objc optional func performEndCall(UUID: Foundation.UUID)
-  @objc optional func performSetMutedCall(UUID: Foundation.UUID, isMuted: Swift.Bool)
-  @objc optional func performStartCall(UUID: Foundation.UUID, isVideo: Swift.Bool)
-  @objc optional func providerDidActivateAudioSession(session: AVFAudio.AVAudioSession)
-  @objc optional func providerDidDeactivateAudioSession(session: AVFAudio.AVAudioSession)
-  @objc optional func providerTimedOutPerformingAction(action: CallKit.CXAction)
+  @objc optional func performAnswerCall(UUID: Foundation::UUID)
+  @objc optional func performEndCall(UUID: Foundation::UUID)
+  @objc optional func performSetMutedCall(UUID: Foundation::UUID, isMuted: Swift::Bool)
+  @objc optional func performStartCall(UUID: Foundation::UUID, isVideo: Swift::Bool)
+  @objc optional func providerDidActivateAudioSession(session: AVFAudio::AVAudioSession)
+  @objc optional func providerDidDeactivateAudioSession(session: AVFAudio::AVAudioSession)
+  @objc optional func providerTimedOutPerformingAction(action: CallKit::CXAction)
 }
-extension MeetHourSDK.PiPViewCoordinator.Position : Swift.Equatable {}
-extension MeetHourSDK.PiPViewCoordinator.Position : Swift.Hashable {}
+extension MeetHourSDK::PiPViewCoordinator.MeetHourSDK::Position : Swift::Equatable {}
+extension MeetHourSDK::PiPViewCoordinator.MeetHourSDK::Position : Swift::Hashable {}
